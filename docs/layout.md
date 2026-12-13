@@ -23,7 +23,7 @@ Demo 参考：`app` → `MainActivity.kt`。
 `lib` 已 `api` 暴露 **Navigation Compose**，使用方 `build.gradle.kts` 无需重复声明即可配合 `ThemeApp`：
 
 ```kotlin
-implementation("com.github.AnkioTomas.theme:lib:VERSION")
+implementation("com.github.android-kotlin-ui.theme:lib:VERSION")
 ```
 
 Activity 建议继承 [`BaseComposeActivity`](getting-started.md)，Manifest 开启预测性返回（见下文）。

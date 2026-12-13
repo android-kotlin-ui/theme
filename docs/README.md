@@ -75,5 +75,5 @@ Compose 主题与组件库：**一套 `Theme*` API**，在 **Miuix KMP** 与 **M
 ## 相关链接
 
 - [项目 README](../README.md)（JitPack 版本与发布）
-- [JitPack](https://jitpack.io/#AnkioTomas/theme)
+- [JitPack](https://jitpack.io/#android-kotlin-ui/theme)
 - 交互演示：运行 `app` → **组件目录**

@@ -13,7 +13,7 @@ maven { url = uri("https://jitpack.io") }
 `build.gradle.kts`：
 
 ```kotlin
-implementation("com.github.AnkioTomas.theme:lib:VERSION")
+implementation("com.github.android-kotlin-ui.theme:lib:VERSION")
 ```
 
 `VERSION` 为 Release 标签或 commit hash。

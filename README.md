@@ -2,7 +2,7 @@
 
 Compose 主题与组件库：在 **Miuix KMP** 与 **Material 3** 之间提供统一 API。业务只写一套 `Theme*` 组件，用户在设置里切换 UI 引擎与颜色模式，无需改界面代码。
 
-[![JitPack](https://jitpack.io/v/AnkioTomas/theme.svg)](https://jitpack.io/#AnkioTomas/theme)
+[![JitPack](https://jitpack.io/v/android-kotlin-ui/theme.svg)](https://jitpack.io/#android-kotlin-ui/theme)
 
 ---
 
@@ -68,10 +68,10 @@ maven { url = uri("https://jitpack.io") }
 `build.gradle.kts`：
 
 ```kotlin
-implementation("com.github.AnkioTomas.theme:lib:VERSION")
+implementation("com.github.android-kotlin-ui.theme:lib:VERSION")
 ```
 
-`VERSION` 为 [Release 标签](https://github.com/AnkioTomas/theme/releases) 或 commit hash。
+`VERSION` 为 [Release 标签](https://github.com/android-kotlin-ui/theme/releases) 或 commit hash。
 
 ### 2. 初始化
 
@@ -191,7 +191,7 @@ theme/
 git tag 1.0.0 && git push origin 1.0.0
 ```
 
-在 [JitPack](https://jitpack.io/#AnkioTomas/theme) 等待构建。本地：`./gradlew :lib:publishToMavenLocal`
+在 [JitPack](https://jitpack.io/#android-kotlin-ui/theme) 等待构建。本地：`./gradlew :lib:publishToMavenLocal`
 
 ---
 
